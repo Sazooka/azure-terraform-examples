@@ -39,8 +39,8 @@ Example:
 terraform plan -var-file="dev.tfvars"
 
 ```bash
-terraform plan -var-file="env/dev.tfvars"
-terraform plan -var-file="env/prod.tfvars"
+terraform plan -var-file="env\dev\dev.tfvars"
+terraform plan -var-file="env\prd\prd.tfvars"
 ```
 
 This helps you keep your configurations reusable across environments.

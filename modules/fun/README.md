@@ -19,10 +19,10 @@ Azure Functions is preferred as the default option.
 
 This repository defines the infrastructure layer for Azure Functions using Terraform.
 
-Function App
-Hosting plan (Consumption)
-Storage Account (required for Functions)
-Managed Identity (if applicable)
+* Function App
+* Hosting plan (Consumption)
+* Storage Account (required for Functions)
+* Managed Identity (if applicable)
 
 Application code and actual use cases are implemented in a separate repository.
 
@@ -103,7 +103,7 @@ vnet_address_space = ["10.1.0.0/20"]  # Matches production sizing
 
 **env/prod/prod.tfvars:**
 ```hcl
-env                = "prod"
+env                = "prd"
 location           = "japaneast"
 vnet_address_space = ["10.2.0.0/20"]  # Same size as staging
 ```

@@ -13,14 +13,14 @@ variable "vnet_address_space" {
   type        = list(string)
 }
 
-variable "subnet_definitions"{
-  type        = map(object({
-    address_prefixes    = string 
-    delegation_name     = optional(string)
-    delegation_service  = optional(string)
-    delegation_actions  = optional(list(string))
+variable "subnet_definitions" {
+  type = map(object({
+    address_prefixes   = string
+    delegation_name    = optional(string)
+    delegation_service = optional(string)
+    delegation_actions = optional(list(string))
     #nsg_key
   }))
-  default = {}
+  default     = {}
   description = "subnet cidr"
 }

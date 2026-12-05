@@ -61,3 +61,19 @@ Donations help cover Azure costs and allow me to continue publishing free infras
 This project operates on a donation basis only and does not sell goods or services.
 Information required under the Act on Specified Commercial Transactions will be provided upon legitimate request.
 
+## Environment Support
+
+This repository is designed to support multiple environments.
+
+| Environment | Status | Description |
+|---|---|---|
+| dev | Implemented | Development and testing |
+| stg | Planned | Staging environment |
+| prd | Planned | Production environment |
+
+### Implementation Notes
+
+- The dev environment is currently implemented.
+- The stg and prd environments are planned.
+- Their configurations and deployment procedures
+  will be added in future updates.

@@ -97,7 +97,7 @@ vnet_address_space = ["10.1.0.0/20"]  # Matches production sizing
 
 **env/prod/prod.tfvars:**
 ```hcl
-env                = "prod"
+env                = "prd"
 location           = "japaneast"
 vnet_address_space = ["10.2.0.0/20"]  # Same size as staging
 ```
