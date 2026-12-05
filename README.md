@@ -18,7 +18,8 @@ This structure helps to:
 ```
 azure-terraform-examples/
 ├── modules/ # Reusable components (e.g., network, app service)
-│ └── network/ # Example module for Virtual Network
+│ └── vnet/ # Example module for Virtual Network
+│ └── snet/ # Example module for Subnet
 ├── env/ # Environment-specific configurations
 │ ├── dev/
 │ ├── stg/

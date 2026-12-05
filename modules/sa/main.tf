@@ -2,7 +2,7 @@
 # Storage Account
 ########################################
 resource "azurerm_storage_account" "main" {
-  name                      = "${var.env}sa${random_string.suffix.result}" 
+  name                      = lower("${var.env}sa${random_string.suffix.result}" )
   resource_group_name       = var.resource_group_name
   location                  = var.location
   account_tier              = "Standard"
