@@ -9,11 +9,15 @@ resource "azurerm_storage_account" "main" {
   account_kind              = "StorageV2"
   account_replication_type  = "LRS"
   https_traffic_only_enabled = true    # Force HTTPS only for secure data transfer. HTTP requests will be blocked.
-  min_tls_version           = "TLS1_2" # Azure Storage will stop accepting TLS 1.0/1.1 after Nov 1, 2025.
-                                       # Early 2026: TLS 1.0/1.1 fully retired.
+  min_tls_version           = "TLS1_2" 
   public_network_access_enabled = false
   allow_nested_items_to_be_public = false
-
+   tags = merge(
+    var.common_tags,
+    {
+      Name = "${var.env}-SA"
+    }
+  )
  }
  
 ########################################

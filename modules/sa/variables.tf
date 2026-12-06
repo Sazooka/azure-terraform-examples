@@ -1,6 +1,11 @@
 variable "env" {
   description = "Environment name"
   type        = string
+  validation {
+    condition     = can(regex("^[a-z0-9]{1,16}$", var.env))
+    error_message = "The env value must contain only lowercase letters and numbers, and must be between 1 and 16 characters."
+  }
+
 }
 
 variable "resource_group_name" {
