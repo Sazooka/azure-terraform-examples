@@ -17,16 +17,18 @@ This structure helps to:
 
 ```
 azure-terraform-examples/
-├── modules/ # Reusable components (e.g., network, app service)
-│ └── vnet/ # Example module for Virtual Network
-│ └── snet/ # Example module for Subnet
+├── modules/ # Reusable components (e.g., vnet functions )
+│ └── rg/    # Example module for Resource Group
+│ └── vnet/  # Example module for Virtual Network
+│ └── snet/  # Example module for Subnet
+│ └── sa/    # Example module for Stotage Account
+│ └── fun/   # Example module for functions
 ├── env/ # Environment-specific configurations
 │ ├── dev/
-│ ├── stg/
-│ └── prd/
+│ ├── stg/   # planned. Contents will be added once the design is finalized.
+│ └── prd/   # planned. Contents will be added once the design is finalized.
 └── README.md
 ```
-
 Example `env/dev/main.tf`:
 
 ```hcl
@@ -37,30 +39,6 @@ module "vnet" {
   location = "xxxxxxxx"
 }
 ```
-
-## License
-
-This project is licensed under the MIT License — see the LICENSE
- file for details.
-
-## Author
-
-Maintained by Sazooka
-
-## Update
-16/12/2025 : Create storage account modules
-07/12/2025 : Create storage account README.md
-
-## Contact
-For inquiries, please contact:
-- GitHub Issues: https://github.com/Sazooka/azure-terraform-examples/issues
-
-## What you are accepting money for
-Donations help cover Azure costs and allow me to continue publishing free infrastructure examples.
-
-# Legal Notice
-This project operates on a donation basis only and does not sell goods or services.
-Information required under the Act on Specified Commercial Transactions will be provided upon legitimate request.
 
 ## Environment Support
 
@@ -78,3 +56,23 @@ This repository is designed to support multiple environments.
 - The stg and prd environments are planned.
 - Their configurations and deployment procedures
   will be added in future updates.
+
+## Update
+2025-12-16 : Create storage account modules
+2025-12-07 : Create storage account README.md
+2026-12-13 : Create function app README.md
+
+## License
+This project is licensed under the MIT License — see the LICENSE
+ file for details.
+
+## Author
+Maintained by Sazooka
+
+## Contact
+For inquiries, please contact:
+- GitHub Issues: https://github.com/Sazooka/azure-terraform-examples/issues
+
+### Donations & Legal Notice
+
+Donations help cover Azure costs and allow me to continue publishing free infrastructure examples. This project operates on a donation basis only and does not sell goods or services. Information required under the Act on Specified Commercial Transactions will be provided upon legitimate request.
